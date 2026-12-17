@@ -71,6 +71,13 @@ test_that("EQ-5D-Y Netherlands gives correct answer", {
   expect_equal(eq5dy3l(c(MO=3,SC=3,UA=3,PD=3,AD=3), "Netherlands"), -0.218)
 })
 
+test_that("EQ-5D-Y Nigeria gives correct answer", {
+  expect_equal(eq5dy3l(c(MO=1,SC=1,UA=1,PD=1,AD=1), "Nigeria"), 1)
+  expect_equal(eq5dy3l(c(MO=2,SC=1,UA=2,PD=3,AD=2), "Nigeria"), 0.566)
+  expect_equal(eq5dy3l(c(MO=2,SC=2,UA=2,PD=2,AD=2), "Nigeria"), 0.657)
+  expect_equal(eq5dy3l(c(MO=3,SC=3,UA=3,PD=3,AD=3), "Nigeria"), 0.117)
+})
+
 test_that("EQ-5D-Y Slovenia gives correct answer", {
   expect_equal(eq5dy3l(c(MO=1,SC=1,UA=1,PD=1,AD=1), "Slovenia"), 1)
   expect_equal(eq5dy3l(c(MO=1,SC=1,UA=1,PD=1,AD=2), "Slovenia"), 0.883)

@@ -5,7 +5,7 @@
 \alias{Y3L}
 \title{EQ-5D-Y-3L value set data}
 \format{
-An object of class \code{data.frame} with 14 rows and 13 columns.
+An object of class \code{data.frame} with 14 rows and 14 columns.
 }
 \source{
 \itemize{
@@ -18,7 +18,8 @@ An object of class \code{data.frame} with 14 rows and 13 columns.
     \item{\strong{Hungary}: Rencz F, Ruzsa G, Bató A, Yang Z, Finch AP, Brodszky V. Value Set for the EQ-5D-Y-3L in Hungary. Pharmacoeconomics. 2022 Sep 20:1–11. \doi{10.1007/s40273-022-01190-2}. Epub ahead of print. PMID: 36123448.}
     \item{\strong{Indonesia}: Fitriana TS, Roudijk B, Purba FD, Busschbach JJV, Stolk E. Estimating an EQ-5D-Y-3L Value Set for Indonesia by Mapping the DCE onto TTO Values. Pharmacoeconomics. 2022 Nov 9. \doi{10.1007/s40273-022-01210-1}. Epub ahead of print.  PMID: 36348155.} 
     \item{\strong{Japan}: Shiroiwa T, Ikeda S, Noto S, Fukuda T, Stolk E. Valuation Survey of EQ-5D-Y Based on the International Common Protocol: Development of a Value Set in Japan. Med Decis Making. 2021 Mar 23:272989X211001859. \doi{10.1177/0272989X211001859}. Epub ahead of print. PMID: 33754886.}
-    \item{\strong{Netherlands}:Roudijk B, Sajjad A, Essers B, Lipman S, Stalmeier P, Finch AP. A Value Set for the EQ-5D-Y-3L in the Netherlands. Pharmacoeconomics. 2022 Oct 10:1–11. \doi{10.1007/s40273-022-01192-0}. Epub ahead of print. PMID: 36216977.}
+    \item{\strong{Netherlands}: Roudijk B, Sajjad A, Essers B, Lipman S, Stalmeier P, Finch AP. A Value Set for the EQ-5D-Y-3L in the Netherlands. Pharmacoeconomics. 2022 Oct 10:1–11. \doi{10.1007/s40273-022-01192-0}. Epub ahead of print. PMID: 36216977.}
+    \item{\strong{Nigeria}: Isah A, Ojiakor I, Obi C, Ugochukwu EJ, Anosike C, Ikeanyi C, Orangi S, Kazungu J, Kairu A, Barasa E, Masiye F, Chirwa J, Roudijk B, Addo R, Purba FD, Onwujekwe O. Africa’s first standard measure for child and adolescent health: The Nigerian EQ-5D-Y-3L value set using composite time trade-off and discrete choice experiments. Health Qual Life Outcomes. 2026 Oct 9. \doi{10.1186/s12955-026-02628-3}}
     \item{\strong{Slovenia}: Prevolnik Rupel V, Ogorevc M; IMPACT HTA HRQoL Group. EQ-5D-Y Value Set for Slovenia. Pharmacoeconomics. 2021 Feb 10. \doi{10.1007/s40273-020-00994-4}. Epub ahead of print. PMID: 33565048.}
     \item{\strong{Spain}: Ramos-Goñi JM, Oppe M, Estévez-Carrillo A, Rivero-Arias O; IMPACT HTA HRQoL Group. Accounting for Unobservable Preference Heterogeneity and Evaluating Alternative Anchoring Approaches to Estimate Country-Specific EQ-5D-Y Value Sets: A Case Study Using Spanish Preference Data. Value Health. 2022 May;25(5):835-843. \doi{10.1016/j.jval.2021.10.013}. Epub 2021 Dec 6. PMID: 35500952.}
     \item{\strong{USA}: Pickard AS, Nazari JL, Ramos-Goñi JM, Gu NY. Valuing child health: an EQ-5D-Y-3L value set for the United States. Value Health. 2025 Nov 26:S1098-3015(25)05689-X. \doi{10.1016/j.jval.2025.11.003}. Epub ahead of print. PMID: 41314415.}
