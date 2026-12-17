@@ -1,6 +1,11 @@
 
 <!-- NEWS.md is generated from NEWS.Rmd. Please edit that file -->
 
+# eq5d (development)
+
+- EQ-5D-5L value set for Türkiye added. Thanks to Birol Yetim for
+  providing higher precision coefficients.
+
 # eq5d 0.17.1 (2026-11-18)
 
 ### Bug fixes

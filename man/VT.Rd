@@ -50,7 +50,7 @@ An object of class \code{data.frame} with 37 rows and 52 columns.
 \item{\strong{Taiwan}: Lin HW, Li CI, Lin FJ, Chang JY, Gau CS, Luo N, Pickard AS, Ramos Goñi JM, Tang CH, Hsu CN. Valuation of the EQ-5D-5L in Taiwan. PLoS One. 2018; 13(12):: e0209344. \doi{10.1371/journal.pone.0209344}. PMID: 30586400.}
 \item{\strong{Thailand}: Pattanaphesaj J, Thavorncharoensap M, Ramos-Goñi JM, Tongsiri S, Ingsrisawang L, Teerawattananon Y. The EQ-5D-5L Valuation study in Thailand. Expert Review of Pharmacoeconomics & Outcomes Research. 2018 Oct;18(5):551-558. \doi{10.1080/14737167.2018.1494574}. PMID: 29958008.}
 \item{\strong{Trinidad_and_Tobago}: Bailey H, Jonker MF, Pullenayegum E, Rencz F, Roudijk B. The EQ-5D-5L valuation study for Trinidad and Tobago. Health Qual Life Outcomes. 2024 Jul 2;22(1):51. \doi{10.1186/s12955-024-02266-7}. PMID: 38956543.}
-\item{\strong{Turkey}: Yetim B, Çelik Y, Öner N, Eryurt MA, Karabulut E, Oppe M, Budakoğlu Iİ, Maral I. Developing a Turkish EQ-5D-5L Value Set: A General Population Valuation Study. Appl Health Econ Health Policy. 2026 Nov 28. \doi{10.1007/s40258-026-01085-9}. Epub ahead of print. PMID: 43106418.}
+\item{\strong{Türkiye}: Yetim B, Çelik Y, Öner N, Eryurt MA, Karabulut E, Oppe M, Budakoğlu Iİ, Maral I. Developing a Turkish EQ-5D-5L Value Set: A General Population Valuation Study. Appl Health Econ Health Policy. 2026 Nov 28. \doi{10.1007/s40258-026-01085-9}. Epub ahead of print. PMID: 43106418.}
 \item{\strong{UAE}: Al Sayah F, Roudijk B, El Sadig M, Al Mannaei A, Farghaly MN, Dallal S, Kaddoura R, Metni M, Elbarazi I, Kharroubi SA. A Value Set for the EQ-5D-5L for United Arab Emirates. Value Health. 2025 Jan 27:S1098-3015(25)00021-X. \doi{10.1016/j.jval.2025.01.003}. Epub ahead of print. PMID: 39880198.}
 \item{\strong{Uganda}: Yang F, Katumba KR, Roudijk B, Yang Z, Revill P, Griffin S, Ochanda PN, Lamorde M, Greco G, Seeley J, Sculpher M. Developing the EQ-5D-5L Value Set for Uganda Using the 'Lite' Protocol. Pharmacoeconomics. 2021 Nov 29:1–13. \doi{10.1007/s40273-021-01101-x}. PMID: 34841471.}
 \item{\strong{UK}: Rowen D, Mukuria C, Bray N, Carlton J, Longworth L, Meads D, Oluboyede Y, O'Neill C, Yang Y. A UK value set for the EQ-5D-5L. Value Health. 2026 Mar 24:S1098-3015(26)00110-5. \doi{10.1016/j.jval.2026.03.008}. Epub ahead of print. PMID: 41887403.}
@@ -68,8 +68,9 @@ VT
 EQ-5D-5L VT value set calculation data for Australia, Belgium, Canada, China, 
 Denmark, Egypt, England, Ethiopia, France, Germany, Ghana, HongKong, Hungary,
 India, Indonesia, Iran, Ireland, Italy, Japan, Malaysia, Mexico, Morocco, 
-Netherlands, NewZealand, Norway, Peru, Philippines, Poland, Portugal, 
-Romania, SaudiArabia, Slovenia, SouthKorea, Spain, Sweden, Taiwan, Thailand, 
-Uganda, UAE, Uruguay, USA, Vietnam and Western Preference Pattern (WePP).
+Netherlands, NewZealand, Nigeria, Norway, Peru, Philippines, Poland, 
+Portugal, Romania, SaudiArabia, Singapore, Slovenia, SouthKorea, Spain, 
+Sweden, Taiwan, Thailand, Trinidad_and_Tobago, Türkiye, UAE, Uganda, UK, 
+Uruguay, USA, Uzbekistan, Vietnam and Western Preference Pattern (WePP).
 }
 \keyword{datasets}

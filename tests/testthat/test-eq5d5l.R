@@ -384,13 +384,13 @@ test_that("EQ-5D-5L Trinidad and Tobago gives correct answer", {
   expect_equal(eq5d5l(c(MO=5,SC=5,UA=5,PD=5,AD=5), "Trinidad_and_Tobago"), -0.563)
 })
 
-test_that("EQ-5D-5L Turkey gives correct answer", {
-  expect_equal(eq5d5l(c(MO=1,SC=1,UA=1,PD=1,AD=1), "Turkey"), 1)
-  expect_equal(eq5d5l(c(MO=2,SC=2,UA=2,PD=2,AD=2), "Turkey"), 0.922)
-  expect_equal(eq5d5l(c(MO=3,SC=3,UA=3,PD=3,AD=3), "Turkey"), 0.798)
-  expect_equal(eq5d5l(c(MO=4,SC=4,UA=4,PD=4,AD=4), "Turkey"), 0.426)
-  expect_equal(eq5d5l(c(MO=5,SC=5,UA=5,PD=5,AD=5), "Turkey"), -0.083, tolerance = .0011)
-  expect_equal(eq5d5l(c(MO=3,SC=2,UA=1,PD=5,AD=4), "Turkey"), 0.643)
+test_that("EQ-5D-5L Türkiye gives correct answer", {
+  expect_equal(eq5d5l(c(MO=1,SC=1,UA=1,PD=1,AD=1), "Turkiye"), 1)
+  expect_equal(eq5d5l(c(MO=2,SC=2,UA=2,PD=2,AD=2), "Turkiye"), 0.922)
+  expect_equal(eq5d5l(c(MO=3,SC=3,UA=3,PD=3,AD=3), "Turkiye"), 0.798)
+  expect_equal(eq5d5l(c(MO=4,SC=4,UA=4,PD=4,AD=4), "Turkiye"), 0.426)
+  expect_equal(eq5d5l(c(MO=5,SC=5,UA=5,PD=5,AD=5), "Turkiye"), -0.083)
+  expect_equal(eq5d5l(c(MO=3,SC=2,UA=1,PD=5,AD=4), "Turkiye"), 0.644)
 })
 
 test_that("EQ-5D-5L United Arab Emirates gives correct answer", {
