@@ -184,6 +184,14 @@ test_that("EQ-5D-5L Japan DCE gives correct answer", {
   expect_equal(eq5d5l(c(MO=5,SC=5,UA=5,PD=5,AD=5), "Japan_DCE"), -0.025)
 })
 
+test_that("EQ-5D-5L Kenya gives correct answer", {
+  expect_equal(eq5d5l(c(MO=1,SC=1,UA=1,PD=1,AD=1), "Kenya"), 1)
+  expect_equal(eq5d5l(c(MO=1,SC=2,UA=1,PD=3,AD=1), "Kenya"), 0.882)
+  expect_equal(eq5d5l(c(MO=1,SC=1,UA=1,PD=2,AD=1), "Kenya"), 0.955)
+  expect_equal(eq5d5l(c(MO=1,SC=1,UA=1,PD=2,AD=2), "Kenya"), 0.913)
+  expect_equal(eq5d5l(c(MO=5,SC=5,UA=5,PD=5,AD=5), "Kenya"), -0.532)
+})
+
 test_that("EQ-5D-5L South Korea gives correct answer", {
   expect_equal(eq5d5l(c(MO=1,SC=1,UA=1,PD=1,AD=1), "SouthKorea"), 1)
   expect_equal(eq5d5l(c(MO=1,SC=2,UA=3,PD=4,AD=5), "SouthKorea"), 0.440)

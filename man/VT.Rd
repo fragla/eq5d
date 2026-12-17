@@ -5,7 +5,7 @@
 \alias{VT}
 \title{EQ-5D-5L VT value set data}
 \format{
-An object of class \code{data.frame} with 37 rows and 52 columns.
+An object of class \code{data.frame} with 37 rows and 53 columns.
 }
 \source{
 \itemize{
@@ -28,6 +28,7 @@ An object of class \code{data.frame} with 37 rows and 52 columns.
 \item{\strong{Ireland}: Hobbins A, Barry L, Kelleher D, Shah K, Devlin N, Ramos Goñi JM, O’Neill C. Utility Values for Health States in Ireland: A Value Set for the EQ-5D-5L. PharmacoEconomics. 2018 Nov;36(11):1345-1353. \doi{10.1007/s40273-018-0690-x}. PMID: 30051267.}
 \item{\strong{Italy}: Finch AP, Meregaglia M, Ciani O, Roudijk B, Jommi C. An EQ-5D-5L value set for Italy using videoconferencing interviews and feasibility of a new mode of administration. Soc Sci Med. 2022 Jan;292:114519. \doi{10.1016/j.socscimed.2021.114519}. Epub 2021 Oct 28. PMID: 34736804.}
 \item{\strong{Japan}: Shiroiwa T, Ikeda S, Noto S, Igarashi A, Fukuda T, Saito S, Shimozuma K. Comparison of Value Set Based on DCE and/or TTO Data: Scoring for EQ-5D-5L Health States in Japan. Value Health. 2016 Jul-Aug;19(5):648-54. \doi{10.1016/j.jval.2016.03.1834}. Epub 2016 Apr 26. PMID: 27565282.}
+\item{\strong{Kenya}: Kairu A, Orangi S, Kazungu J, Waithaka D, Muriu N, Bruba MM, Kiluva S, Ng’ethe J, Muvengei DM, Khamis HL, Kipyego I, Wandei S, Mugambi JK, Muthuri K, Chirwa J, Masiye F, Isah A, Onwujekwe O, Addo R, Roudijk B, Oppe M, Barasa E. Valuing health in Kenya: an EQ-5D-5L value set for quality adjusted life years (QALYs) estimation. Cost Eff Resour Alloc. 2026 Nov 26. \doi{10.1186/s12962-026-00865-3}}
 \item{\strong{Malaysia}: Shafie AA; Vasan Thakumar A; Lim CJ;Luo N; Rand-Hendriksen K; Yusof FA. EQ-5D-5L Valuation for the Malaysian Population. PharmacoEconomics. 2019 May;37(5):715-725. \doi{10.1007/s40273-018-0758-7}. PMID: 30535779.}
 \item{\strong{Mexico}: Gutierrez-Delgado C, Galindo-Suárez RM, Cruz-Santiago C, Shah K, Papadimitropoulos M, Feng Y, Zamora B, Devlin N. EQ-5D-5L Health-State Values for the Mexican Population. Appl Health Econ Health Policy. 2021 Nov;19(6):905-914. \doi{10.1007/s40258-021-00658-0}. Epub 2021 Jun 26. PMID: 34173957.}
 \item{\strong{Morocco}: Azizi A, Boutib A, Achak D, Purba FD, Rencz F, Saad E, Hilali A, Ahid S, Nejjari C, Stolk EA, Roudijk B, Youlyouz-Marfak I, Marfak A.Valuing health-related quality of life: an EQ-5D-5L value set for Morocco. Qual Life Res. 2025 Feb 28. \doi{10.1007/s11136-025-03930-1}. Online ahead of print. PMID: 40019677.}
